@@ -41,7 +41,6 @@ class AchievementsController < ApplicationController
     @achievement.destroy
     redirect_to achievements_path
   end
-
   private
 
   def achievement_params
