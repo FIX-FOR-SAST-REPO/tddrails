@@ -8,7 +8,6 @@
 This project contains some examples of how use TDD with Ruby on Rails.
 
 ## Used technologies
-
 The main technologies and Rails gems used in this project are:
 
 ### Development
