@@ -53,7 +53,7 @@ group :development, :test do
   gem 'byebug', platforms: [:mri, :mingw, :x64_mingw]
   # Adds support for Capybara system testing and selenium driver
   gem 'selenium-webdriver', '>= 3.4.4'
-  gem 'factory_girl_rails', '>= 4.9.0'
+  gem 'factory_bot_rails', '>= 6.2.0'
   gem 'rspec-rails', '~> 3.9', '>= 3.9.1'
   gem 'rails-controller-testing', '>= 1.0.5'
 end
