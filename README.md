@@ -25,7 +25,7 @@ implementation and Rails hooks.
 * [Capybara](https://github.com/teamcapybara/capybara) - acceptance test framework for web applications.
 * [Rspec](https://github.com/rspec/rspec-rails) - testing framework for Rails 3.x, 4.x and 5.0.
 * [Cucumber](https://cucumber.io/) - software tool used by computer programmers for testing other software. It runs 
-automated acceptance tests written in a behavior-driven development (BDD) style 
+automated acceptance tests written in a behavior-driven sdevelopment (BDD) style 
 * [Minitest](https://github.com/seattlerb/minitest) - provides a complete suite of testing facilities supporting TDD, 
 BDD, mocking, and benchmarking.
 * [Database Cleaner](https://github.com/DatabaseCleaner/database_cleaner) - strategies for cleaning databases in Ruby.
