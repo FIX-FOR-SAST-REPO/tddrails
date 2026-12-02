@@ -20,7 +20,6 @@ Sinatra and other Ruby web frameworks.
 * [The Twitter Ruby Gem](https://github.com/sferik/twitter) - a Ruby interface to the Twitter API.
 * [ActiveModelSerializers](https://github.com/rails-api/active_model_serializers) - ActiveModel::Serializer 
 implementation and Rails hooks.
-
 ### Testing
 * [Capybara](https://github.com/teamcapybara/capybara) - acceptance test framework for web applications.
 * [Rspec](https://github.com/rspec/rspec-rails) - testing framework for Rails 3.x, 4.x and 5.0.
